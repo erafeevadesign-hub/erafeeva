@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Портфолио — [Твоё имя]</title>
+  <meta name="description" content="Портфолио художника — иллюстрация, живопись, инсталляции. [Краткое описание]" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico">
+  <style>
+    body{font-family:"Inter",sans-serif;margin:0;padding:0;background:#111;color:#eee}
+    h1,h2,h3{font-weight:700}
+    .wrap{max-width:900px;margin:0 auto;padding:20px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+    .gallery img{width:100%;height:200px;object-fit:cover;border-radius:8px;cursor:pointer;transition:transform 0.3s}
+    .gallery img:hover{transform:scale(1.03)}
+    header,footer{text-align:center;margin:20px 0}
+    a.btn{display:inline-block;background:#e27d60;color:#111;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>[Твоё имя] — Художник / Иллюстратор</h1>
+      <p>Иллюстрация • Живопись • Инсталляции</p>
+    </header>
+
+    <section>
+      <h2>Обо мне</h2>
+      <p>Я создаю эмоциональные иллюстрации и картины о любви, трансформации и судьбе. Мои работы используются в обложках, книжных иллюстрациях и инсталляциях.</p>
+    </section>
+
+    <section>
+      <h2>Портфолио</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?w=1200&q=80" alt="Работа 1">
+        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=1200&q=80" alt="Работа 2">
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=1200&q=80" alt="Работа 3">
+      </div>
+    </section>
+
+    <section>
+      <h2>Контакты</h2>
+      <p>Email: your@email.com</p>
+      <a class="btn" href="mailto:your@email.com">Написать мне</a>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> [Твоё имя]. Все права защищены.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
